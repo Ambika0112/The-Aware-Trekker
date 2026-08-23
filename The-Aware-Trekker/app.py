@@ -8,7 +8,7 @@ from models import User, Trek, Booking
 from models import UserRole, TrekDifficulty
 from models import TrekStatus, BookingStatus
 
-
+ 
 app = Flask(__name__)
 
 app.config["SECRET_KEY"] = "trekking123"
@@ -37,7 +37,7 @@ def admin_only():
 def staff_only():
     if current_user.role != UserRole.STAFF:
         flash("Access denied.")
-        return False
+        return False  
     return True
 
 
